@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-02T11:55:15+00:00",
-  "claude_code_last_version": "2.1.334",
+  "last_run": "2026-12-03T11:54:50+00:00",
+  "claude_code_last_version": "2.1.335",
   "seen": [
     "https://forwardfuture.com/newsletter/daily/2026-10-27/anthropic-s-807b-bet-ai-regulation-openai-s-gpt-6-1-terra",
     "https://forwardfuture.com/newsletter/daily/2026-10-28/ai-vs-computing-theory-game-copyright-wars-qwen-s-data-leak",
@@ -187,6 +187,11 @@
     "https://simonwillison.net/2026/Dec/1/ty/",
     "https://simonwillison.net/2026/Dec/1/datasette-2/",
     "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-    "https://simonwillison.net/2026/Dec/1/josh-dunsterville/"
+    "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+    "https://forwardfuture.com/newsletter/daily/2026-12-03/buffett-s-insurance-empire-google-s-cell-ai-encryption-risks",
+    "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+    "https://simonwillison.net/2026/Dec/2/datasette/"
   ]
 }
