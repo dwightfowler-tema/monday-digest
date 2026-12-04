@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-03T11:54:50+00:00",
-  "claude_code_last_version": "2.1.335",
+  "last_run": "2026-12-04T11:54:36+00:00",
+  "claude_code_last_version": "2.1.336",
   "seen": [
     "https://forwardfuture.com/newsletter/daily/2026-10-27/anthropic-s-807b-bet-ai-regulation-openai-s-gpt-6-1-terra",
     "https://forwardfuture.com/newsletter/daily/2026-10-28/ai-vs-computing-theory-game-copyright-wars-qwen-s-data-leak",
@@ -192,6 +192,11 @@
     "https://openai.com/index/the-demand-for-frontier-intelligence",
     "https://simonwillison.net/2026/Dec/3/matthew-prince/",
     "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-    "https://simonwillison.net/2026/Dec/2/datasette/"
+    "https://simonwillison.net/2026/Dec/2/datasette/",
+    "https://openai.com/index/how-we-measure-alignment",
+    "https://forwardfuture.com/newsletter/originals/why-gpus-are-scarce-and-idle-at-the-same-time",
+    "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+    "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+    "https://www.cloudroom.dev/"
   ]
 }
