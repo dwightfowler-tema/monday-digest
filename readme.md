@@ -16,5 +16,6 @@
 | `.mcp.json` | The MCP server `fetch`, used for feeds and pages |
 | `state/last-run.json` | When the last run happened and what was already reported |
 | `digests/` | One dated digest per day |
+| `scripts/render_email.py` | Turns the day's digest into the HTML and plain-text email bodies |
 | `CLAUDE.md` | Points Claude at `DIGEST.md` |
 | `PLAN.md` | To-do list for changes to the project itself (not read during runs) |
