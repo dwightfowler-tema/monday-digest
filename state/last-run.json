@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-08T11:54:27+00:00",
-  "claude_code_last_version": "2.1.339",
+  "last_run": "2026-12-09T11:54:36+00:00",
+  "claude_code_last_version": "2.1.340",
   "seen": [
     "https://forwardfuture.com/newsletter/daily/2026-10-27/anthropic-s-807b-bet-ai-regulation-openai-s-gpt-6-1-terra",
     "https://forwardfuture.com/newsletter/daily/2026-10-28/ai-vs-computing-theory-game-copyright-wars-qwen-s-data-leak",
@@ -214,6 +214,13 @@
     "https://forwardfuture.com/newsletter/originals/the-disposable-app-how-i-use-claude-to-build-software-on-demand",
     "https://forwardfuture.com/newsletter/originals/cybersecurity-in-the-age-of-ai-what-s-at-risk-and-how-to-stay-safe",
     "https://simonwillison.net/2026/Dec/7/llm/",
-    "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "https://forwardfuture.com/newsletter/daily/2026-12-09/cyber-reporting-push-legacy-transformation-nano-banana-3",
+    "https://openai.com/index/vulnerability-response-with-ai",
+    "https://simonwillison.net/2026/Dec/9/datasette/",
+    "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+    "https://simonwillison.net/2026/Dec/8/earshot/",
+    "https://simonwillison.net/2026/Dec/8/anthropic/"
   ]
 }
