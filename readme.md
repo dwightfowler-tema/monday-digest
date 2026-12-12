@@ -4,7 +4,7 @@
 
 ## How it works
 
-- **Where it runs:** a Claude Code cloud task (a "Routine") in the `env-monday-digest` environment. It does not need your computer.
+- **Where it runs:** a Claude Code cloud task (a "Routine") in a cloud environment (its name is still `env-monday-digest` until Dwight renames it). It does not need your computer.
 - **What it does:** follows `DIGEST.md`, checks the sources in `sources.md`, writes `digests/YYYY-MM-DD.md`, updates `state/last-run.json`, pushes to `main`, and emails you the digest every morning (6:53 AM Eastern).
 - **Getting the results:** check your Gmail, or run `git pull` here and open `digests/`.
 - **Running it by hand:** open Claude Code in this folder and say "run my digest", or run `claude -p "run my digest"`.
